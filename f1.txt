@@ -1,6 +1,4 @@
-<<<<<<< HEAD
 welcome to git
 new data added in f1.txt
-=======
 new data in frontend
->>>>>>> frontend
+
